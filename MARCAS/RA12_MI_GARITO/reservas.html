@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>El Ojo que Todo lo Bebe</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body class="d-flex flex-column min-vh-100 bg-body-tertiary">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-semibold text-white" href="index.html">El Ojo que Todo lo Bebe</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="garito.html">El Garito</a></li>
+                    <li class="nav-item"><a class="nav-link" href="carta.html">Carta y Menú</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fiesta.html">Nochevieja</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="reservas.html">Reservas</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5" style="max-width: 600px;">
+        <h2 class="text-danger fw-bold mb-4">Reservar Mesa o Entrada</h2>
+        <form class="card border-secondary-subtle p-4 bg-white" onsubmit="alert('Reserva enviada'); return false;">
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Nombre</label>
+                <input type="text" class="form-control" required>
+            </div>
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Teléfono</label>
+                <input type="tel" class="form-control" required>
+            </div>
+            <div class="mb-3">
+                <label class="form-label fw-semibold">¿Qué quieres reservar?</label>
+                <select class="form-select">
+                    <option>Solo Fiesta - Entrada Normal (20€)</option>
+                    <option>Solo Fiesta - Barra Libre (35€)</option>
+                    <option>Menú Cena Nochevieja + Fiesta (55€)</option>
+                    <option>Mesa para comer/cenar otro día</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label class="form-label fw-semibold">¿Cuántos sois?</label>
+                <input type="number" class="form-control" value="2" min="1">
+            </div>
+            <button type="submit" class="btn btn-danger w-100">Enviar Reserva</button>
+        </form>
+    </div>
+
+    <footer class="bg-dark text-white text-center p-3 mt-auto">
+        <small>El Ojo que Todo lo Bebe - Calle Ojo 23</small>
+    </footer>
+
+</body>
+</html>
